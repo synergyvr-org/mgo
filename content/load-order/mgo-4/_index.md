@@ -5,8 +5,8 @@ weight = 10
 
 MGO 4.0 is still in beta, so there's more than one build to choose from. Most people want the current one.
 
-{{< chapter-heading href="rc4.5" >}}
-## Internal (RC4.5)
+{{< chapter-heading href="rc4.6" >}}
+## Internal (RC4.6)
 
 The build the dev team is working with on the way to RC5. This exact build will not be released more widely, but it shows where the list is headed, with a changelog against the current release.
 {{< /chapter-heading >}}
