@@ -1,13 +1,15 @@
 +++
-title = 'MGO 4.0 RC4.1 (current)'
-linkTitle = 'Current (RC4.1)'
-weight = 20
-aliases = ['/load-order/current/', '/load-order/mgo-4-rc4/']
+title = 'MGO 4.0 RC4.1 (previous)'
+linkTitle = 'Previous (RC4.1)'
+weight = 30
+aliases = ['/load-order/previous/', '/load-order/mgo-4-rc4/']
 +++
 
 ## Updated 2026-09-10
 
-**MGO 4.0 RC4.1** is officially released! If you installed the original version of RC4, you'll want to install this over it. The load order is here, along with a [list of changes from RC3](#differences-from-rc3).
+This is the previous beta release. The current one is [MGO 4.0 RC4.2](/load-order/current/).
+
+**MGO 4.0 RC4.1** replaced the original release of RC4. The load order is here, along with a [list of changes from RC3](#differences-from-rc3).
 
 ## Load Order
 

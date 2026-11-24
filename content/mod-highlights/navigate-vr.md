@@ -31,7 +31,7 @@ The mod's author is upfront that these hand-drawn maps were never meant as preci
 
 ## The framework and the map packs
 
-The piece that makes RC4.1's map collection possible is the {{< nexus 189442 >}}NavigateVR Map Framework{{< /nexus >}}, a new SKSEVR plugin by LivSterling. It lets add-on packs register maps for specific worldspaces through simple JSON definitions, without anyone having to rewrite NavigateVR's scripts for every new pack. Draw your Map of Provinces and Isles, and the framework checks where you're standing and puts the right map in your hand; if no pack covers that worldspace, it steps aside and NavigateVR behaves as it always did.
+The piece that makes RC4.2's map collection possible is the {{< nexus 189442 >}}NavigateVR Map Framework{{< /nexus >}}, a new SKSEVR plugin by LivSterling. It lets add-on packs register maps for specific worldspaces through simple JSON definitions, without anyone having to rewrite NavigateVR's scripts for every new pack. Draw your Map of Provinces and Isles, and the framework checks where you're standing and puts the right map in your hand; if no pack covers that worldspace, it steps aside and NavigateVR behaves as it always did.
 
 MGO ships eight add-ons alongside it. Five add maps for places that never had them:
 

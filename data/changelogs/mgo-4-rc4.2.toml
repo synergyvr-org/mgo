@@ -1,0 +1,45 @@
+# Annotations for the modlist-changelog shortcode on the RC4.2 load order page.
+# Loaded automatically because the file is named after the list CSV.
+# A swap or rename only applies to a comparison where every `from` is gone and
+# every `to` is new, so this one file serves both changelogs on the page.
+
+[[swap]]
+from = ["RacemenuVR", "RaceMenu VR Layout Fix", "RaceMenu VR Position Tweaks"]
+to = "RaceMenu VR 2"
+
+[[swap]]
+from = "PrismaUI VR - Alpha 8"
+to = "Prisma UI - Next-Gen Web UI Framework"
+
+[[swap]]
+from = [
+  "CSX-VR - AMD Quality Preset",
+  "CSX -VR - AMD Balanced Preset",
+  "CSX-VR - AMD Performance Preset",
+  "CSX-VR - NVIDIA Quality Preset",
+  "CSX -VR - NVIDIA Balanced Preset",
+  "CSX -VR - NVIDIA Performance Preset",
+]
+to = [
+  "CSX Quality Preset - Press END On PC To Customize",
+  "CSX Balanced Preset - Press END On PC To Customize",
+  "CSX Performance Preset - Press END On PC To Customize",
+]
+
+[[swap]]
+from = ["The Eyes of Beauty - Ai Remastered - Vanilla Replacer", "The Eyes of Beauty - Vampire Eyes Remastered"]
+to = "Eyes Nouveaux"
+
+[[swap]]
+from = "Mature Skin Complexion for Women - Mommy"
+to = "LOVERGIRL Skin - HD Complexion for Women"
+
+[[swap]]
+from = "Better Sleep Wait Menu"
+to = "Modern Wait Menu - Use 12 hours system"
+
+[[rename]]
+from = "LOD Distance - Quality (24GB VRAM Recommended)"
+to = "LOD Distance - Quality"
+
+[notes]

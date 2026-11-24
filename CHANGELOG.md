@@ -4,6 +4,17 @@ All notable changes to the MGO documentation site, based on its [deployments](ht
 
 The site deploys continuously from `main`, so entries are grouped by date rather than version. Each date collects everything that went live that day. Multiple deployments of the same commit (re-runs and retries) are merged. The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## 2026-11-24
+
+### Added
+- Added the load order for MGO 4.0 RC4.2, the new current release. It now takes over `/load-order/current/`.
+
+### Changed
+- RC4.1 moves to the _Previous_ spot under MGO 4.0 BETA, and `/load-order/previous/` now points to it. The RC3 load order page is now hidden and removed from navigation, but direct links will not break.
+- Onboarding now follows RC4.2's setup steps.
+- The internal build's changelog now compares against RC4.2, the current release, instead of RC4.1.
+- SkyrimNet links now go to its new Nexus page.
+
 ## 2026-11-20
 
 ### Added

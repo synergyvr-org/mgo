@@ -331,6 +331,7 @@ categories:
     uses:
     - mod: SkyrimNet
       action: Voice thought
+      nexus: 198346
       optional: true
       context: Voice-thought input; documented V-key control.
   - input: Z
@@ -341,15 +342,6 @@ categories:
       action: Export the head
       nexus: 19080
       context: Inside RaceMenu. Standard gamepad equivalents; the VR adaptation may differ.
-  - input: Shift + 7
-    keys:
-    - Shift
-    - '7'
-    uses:
-    - mod: IntelEngine
-      action: Open dashboard
-      optional: true
-      context: Requires PrismaUI.
   - input: Shift + 8
     keys:
     - Shift
@@ -402,6 +394,7 @@ categories:
     uses:
     - mod: SkyrimNet
       action: Toggle GameMaster
+      nexus: 198346
       optional: true
       context: Toggle the GameMaster system.
     - mod: SkyUI VR
@@ -430,6 +423,7 @@ categories:
     uses:
     - mod: SkyrimNet
       action: Open dashboard
+      nexus: 198346
       optional: true
       context: Open / close the in-game dashboard. Beta 21 and later documentation.
   - input: Ctrl + F6
@@ -439,6 +433,7 @@ categories:
     uses:
     - mod: SkyrimNet
       action: Toggle dashboard inspector
+      nexus: 198346
       optional: true
       context: Beta 21 PrismaUI dashboard. While the dashboard is open; follows a remapped dashboard key.
   - input: F12
@@ -447,6 +442,7 @@ categories:
     uses:
     - mod: SkyrimNet
       action: Open wheel menu
+      nexus: 198346
       optional: true
       context: Open the SkyrimNet wheel, including filter / faction-management options.
   - input: Esc
@@ -463,6 +459,7 @@ categories:
       context: SeverActions 4.x. Only while its menu is open.
     - mod: SkyrimNet
       action: Close the dashboard / chat
+      nexus: 198346
       optional: true
       context: Beta 28 with Magelight UI. Page Up is the Magelight toggle key; Escape also closes the view.
   - input: Tab
@@ -555,6 +552,7 @@ categories:
     uses:
     - mod: SkyrimNet
       action: Close the dashboard / chat
+      nexus: 198346
       optional: true
       context: Beta 28 with Magelight UI. Page Up is the Magelight toggle key; Escape also closes the view.
   - input: Up Arrow
@@ -603,6 +601,7 @@ categories:
       context: During an OStim scene or its interface.
     - mod: SkyrimNet
       action: Capture crosshair target / player
+      nexus: 198346
       optional: true
       context: Beta 28. Opens a capture dialog on desktop; VR keeps direct capture.
   - input: Ctrl + Numpad 0
@@ -612,6 +611,7 @@ categories:
     uses:
     - mod: SkyrimNet
       action: Capture directly without the capture dialog
+      nexus: 198346
       optional: true
       context: Beta 28 desktop capture behavior. Ctrl plus the default capture key skips the dialog; VR already uses direct capture.
   - input: Numpad 1

@@ -7,7 +7,7 @@ aliases = ['/load-order/next/', '/load-order/internal/']
 
 ## Updated 2026-11-20
 
-**MGO 4.0 RC4.6** is an internal build, shared with the dev team while they work toward **RC5**. This won't be released more widely as-is, but it's the best look at where the list is headed. The load order is here, along with a [list of changes from RC4.1](#differences-from-rc4.1).
+**MGO 4.0 RC4.6** is an internal build, shared with the dev team while they work toward **RC5**. This won't be released more widely as-is, but it's the best look at where the list is headed. The load order is here, along with a [list of changes from RC4.2](#differences-from-rc4.2).
 
 You can also see [all of the changes since MGO 3.8.8.1](#differences-from-mgo-3881).
 
@@ -21,9 +21,9 @@ Mod names link to their Nexus pages where one exists, and the marker beside each
 
 {{< modlist "mgo-4-rc4.6.csv" >}}
 
-## Differences from RC4.1
+## Differences from RC4.2
 
-{{< modlist-changelog base="mgo-4-rc4.1.csv" list="mgo-4-rc4.6.csv" base-label="RC4.1" list-label="RC4.6" >}}
+{{< modlist-changelog base="mgo-4-rc4.2.csv" list="mgo-4-rc4.6.csv" base-label="RC4.2" list-label="RC4.6" >}}
 
 ## Differences from MGO 3.8.8.1
 

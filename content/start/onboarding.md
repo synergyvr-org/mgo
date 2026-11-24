@@ -11,7 +11,7 @@ If you've created a shortcut, use that to launch MO2. If not, find {{< file >}}M
 MO2 takes a little while to start. Even the splash screen may not appear right away. Resist the temptation to launch it again. Just wait.
 
 {{< aside type="btw" title="Full load order" >}}
-This documents the onboarding steps for MGO 4.0 **RC4.1**, the current release. Check out the [full load order for RC4.1](/load-order/current/) on this very site if you want the whole scoop.
+This documents the onboarding steps for MGO 4.0 **RC4.2**, the current release. Check out the [full load order for RC4.2](/load-order/current/) on this very site if you want the whole scoop.
 {{< /aside >}}
 
 ## Quick Start
@@ -101,6 +101,9 @@ To choose it, enable the single mod (with the really long label) in the **Open C
   <i class="fa fa-folder"></i> ▸▸▸▸ Controller Bindings
 </div>
 <div class="mod sub">
+  <input type="checkbox" class="readonly"> Modern SteamVR Input - Steam Frame
+</div>
+<div class="mod sub">
   <input type="checkbox" class="readonly"> VRIK Controller Bindings - Easy Shout
 </div>
 <div class="mod sub">
@@ -109,8 +112,13 @@ To choose it, enable the single mod (with the really long label) in the **Open C
 <div class="mod sub">
   <input type="checkbox" class="readonly"> Controller Bindings - Kvite
 </div>
+<div class="mod sub">
+  <input type="checkbox" class="readonly"> VR Menu Mouse Fix
+</div>
 
 The **Controller Bindings** folder provides three alternate control schemes. Skyrim VR's default controls were designed for the Vive Wands, and they weren't designed with today's mods in mind. (In all fairness, they didn't exist yet.) Choose only _one_ of these. If they're all disabled (and you're not using OC Unleashed), Skyrim VR's default controls will apply.
+
+Two more entries sit alongside them. {{< nexus 194274 >}}Modern SteamVR Input{{< /nexus >}} routes Skyrim VR's controls through SteamVR's newer action-based input system, so you can remap them in SteamVR's own bindings screen, and it supports extra controller buttons, like the Steam Frame's (hence its label in MO2). **VR Menu Mouse Fix** ({{< nexus 118579 >}}Stable Hands{{< /nexus >}} on Nexus) smooths out the menu mouse, so it's less jittery when you point at things with a controller.
 
 {{< aside type="alert" title="OC Unleashed compatibility" >}}
 If you're using OpenComposite Unleashed, OCU needs to manage your controller bindings. Do _not_ enable any of the bindings in this section. You can use the OCU Configurator app to select from a variety of presets—including all of these—or cook up a control scheme of your own.
@@ -133,29 +141,14 @@ Skip these and Skyrim VR may crash or render incorrectly on SteamVR until the ol
 <div class="separator sub mo2-cs">
   <i class="fa fa-folder"></i> ▸▸▸ Community Shaders - Press END in Game to Customize
 </div>
-<div class="separator sub mo2-amd">
-  <i class="fa fa-folder"></i> ▸▸▸▸ AMD
+<div class="mod sub">
+  <input type="checkbox" class="readonly"> CSX Quality Preset - Press END On PC To Customize
 </div>
 <div class="mod sub">
-  <input type="checkbox" class="readonly"> CSX-VR - AMD Quality Preset
+  <input type="checkbox" class="readonly"> CSX Balanced Preset - Press END On PC To Customize
 </div>
 <div class="mod sub">
-  <input type="checkbox" class="readonly"> CSX -VR - AMD Balanced Preset
-</div>
-<div class="mod sub">
-  <input type="checkbox" class="readonly"> CSX-VR - AMD Performance Preset
-</div>
-<div class="separator sub mo2-nvidia">
-  <i class="fa fa-folder"></i> ▸▸▸▸ Nvidia
-</div>
-<div class="mod sub">
-  <input type="checkbox" class="readonly"> CSX-VR - NVIDIA Quality Preset
-</div>
-<div class="mod sub">
-  <input type="checkbox" class="readonly"> CSX -VR - NVIDIA Balanced Preset
-</div>
-<div class="mod sub">
-  <input type="checkbox" class="readonly"> CSX -VR - NVIDIA Performance Preset
+  <input type="checkbox" class="readonly"> CSX Performance Preset - Press END On PC To Customize
 </div>
 <div class="separator sub mo2-grass">
   <i class="fa fa-folder"></i> ▸▸▸ Grass Density & LODs (Optional)
@@ -164,16 +157,16 @@ Skip these and Skyrim VR may crash or render incorrectly on SteamVR until the ol
   <input type="checkbox" class="readonly"> Grass Density - Quality
 </div>
 <div class="mod sub">
-  <input type="checkbox" class="readonly"> LOD Distance - Quality (24GB VRAM Recommended)
+  <input type="checkbox" class="readonly"> LOD Distance - Quality
 </div>
 
 **Step 3** includes a few performance-related presets.
 
-The [**Community Shaders**](/performance/community-shaders/) presets are split by GPU brand again. Open the folder that matches your video card (AMD or Nvidia), then enable _one_ preset total: _Quality_, _Balanced_, or _Performance_. The labels are self-explanatory, but when has that ever stopped me? _Quality_ includes all the fanciest visuals, but has a fairly significant impact on your frame rate. _Performance_ is more forgiving, and it still looks _good_. _Balanced_, as you might expect, sits between the two. (And as the folder label says, you can press <kbd>END</kbd> on your keyboard to customize Community Shaders further, though certain adjustments will prompt shaders to re-compile.)
+The [**Community Shaders**](/performance/community-shaders/) presets work with any video card again, with no more separate AMD and Nvidia folders. Enable _one_ of them: _Quality_, _Balanced_, or _Performance_. The labels are self-explanatory, but when has that ever stopped me? _Quality_ includes all the fanciest visuals, but has a fairly significant impact on your frame rate. _Performance_ is more forgiving, and it still looks _good_. _Balanced_, as you might expect, sits between the two. (And as the folder label says, you can press <kbd>END</kbd> on your keyboard to customize Community Shaders further, though certain adjustments will prompt shaders to re-compile.)
 
 Don't combine these presets with OCU's upscalers. Upscale in one place or the other, never both. (The [Community Shaders](/performance/community-shaders/) page covers this in more detail.)
 
- **Grass Density** and **LOD Distance** each offer an optional _Quality_ preset here. Left unchecked (the default), you get the lighter performance versions. Check one to trade frames for denser grass or better-looking distant objects. Both impact FPS when outdoors, so be aware of the trade-off (and the LOD entry means that 24GB-of-VRAM parenthetical: skip it on smaller cards).
+ **Grass Density** and **LOD Distance** each offer an optional _Quality_ preset here. Left unchecked (the default), you get the lighter performance versions. Check one to trade frames for denser grass or better-looking distant objects. Both impact FPS when outdoors, so be aware of the trade-off.
 
  {{< aside type="btw" title="LOD?" >}}
  LOD stands for _Level of Detail_ and which set of pre-generated LODs you use determines how detailed distant geometry (terrain, trees, structures, etc.) will appear. Even the _performance_ presets look quite good, so if you're looking to save some frames, this is a good place to do it.
@@ -206,19 +199,13 @@ Whenever you enable (or disable) an optional mod that has a plugin, run {{< btn-
   <input type="checkbox" class="readonly"> SkyrimNet
 </div>
 <div class="mod">
-  <input type="checkbox" class="readonly"> SeverActions
-</div>
-<div class="mod">
-  <input type="checkbox" class="readonly"> IntelEngine
-</div>
-<div class="mod">
   <input type="checkbox" class="readonly"> OStimNet
 </div>
 <div class="mod">
-  <input type="checkbox" class="readonly"> Skyrim VR Refocused
+  <input type="checkbox" class="readonly"> SeverActions
 </div>
 <div class="mod">
-  <input type="checkbox" class="readonly"> Dragonborn Voice Over
+  <input type="checkbox" class="readonly"> Skyrim VR Refocused
 </div>
 <div class="mod">
   <input type="checkbox" class="readonly"> S.T.F.U — Skyrim Talk Filter Utility
@@ -230,11 +217,11 @@ Whenever you enable (or disable) an optional mod that has a plugin, run {{< btn-
   <input type="checkbox" class="readonly"> Say It - Dragonborn Voice Control - WhisperGPU
 </div>
 
-This section includes mods for incorporating AI NPCs into the game via SkyrimNet and its plugins, as well as voice features in both directions: Say It listens to you, and {{< nexus 84329 >}}Dragonborn Voice Over{{< /nexus >}} gives your famously silent character a speaking voice.
+This section includes mods for incorporating AI NPCs into the game via SkyrimNet and its plugins, as well as voice recognition with Say It.
 
 ### SkyrimNet
 
-{{< github "MinLL/SkyrimNet-GamePlugin" >}}SkyrimNet{{< /github >}} and its plugins offer LLM-powered NPCs and can even invent game scenarios. There's enough to it that it gets [its own section](/skyrimnet) on this site.
+{{< nexus 198346 >}}SkyrimNet{{< /nexus >}} and its plugins offer LLM-powered NPCs and can even invent game scenarios. There's enough to it that it gets [its own section](/skyrimnet) on this site.
 
 {{< aside type="btw" title="Focus!" >}}
 SkyrimNet hotkeys won't work properly if the game doesn't have keyboard focus, so be sure to enable Skyrim VR Refocused as well.
@@ -280,19 +267,10 @@ If you want to give the runes a different look, {{< nexus 137611 >}}Alternative 
   <i class="fa fa-folder"></i> ▸▸▸ Convenience
 </div>
 <div class="mod">
-  <input type="checkbox" class="readonly"> VR Menu Mouse Fix
-</div>
-<div class="mod">
   <input type="checkbox" class="readonly"> Insects Begone REDUX
 </div>
 <div class="mod">
-  <input type="checkbox" class="readonly"> Better Sleep Wait Menu
-</div>
-<div class="mod">
   <input type="checkbox" class="readonly"> Prisma UI Additem Menu
-</div>
-<div class="mod">
-  <input type="checkbox" class="readonly"> My Minimalistic AutoSave Mod
 </div>
 <div class="mod">
   <input type="checkbox" class="readonly"> Unread Books Glow SSE with MCM
@@ -303,8 +281,6 @@ The mods in the _Convenience_ section are mostly  self-explanatory, but I want t
 {{< nexus 179949 >}}Prisma UI AddItemMenu{{< /nexus >}} is a lightweight, fast, and feature-packed mod for adding any item from the game (or from mods!) to your inventory. It's categorized and searchable, and it lets you consume items directly from the menu. This mod, courtesy of Wondernutts, saved the day when an older AddItem mod was sent to Oblivion, keeping many modlists (including some previous versions of MGO) from being downloadable. This one also happens to be much, much better.
 
 {{< nexus 105045 >}}Insects Begone REDUX{{< /nexus >}} is the mod you're looking for if you have arachnophobia, or just don't care to see arachnids and other creepy-crawly things in VR. Enable this mod, and they'll be replaced.
-
-MGO has historically advised against using Skyrim's AutoSave feature. {{< nexus 37133 >}}My Minimalistic AutoSave Mod{{< /nexus >}} is meant to be relatively unobtrusive, and because it's configured to use _full saves_, it ought to actually work. (Full saves do cause a bit more of a stutter than the unsafe quicksaves, so keep that in mind.)
 
 ---
 ## Difficulty
@@ -341,10 +317,15 @@ MGO's combat runs on {{< nexus 34549 >}}Blade and Blunt{{< /nexus >}}, a combat 
   <input type="checkbox" class="readonly"> Swap Drop and Hold Redux - VR
 </div>
 <div class="mod">
+  <input type="checkbox" class="readonly"> QuickPocket - Swiftness of Stealing
+</div>
+<div class="mod">
   <input type="checkbox" class="readonly" checked> Minimal Enemy Healthbar VR - Remove Enemy Health Bar
 </div>
 
 Immersion is a high priority for MGO. The list includes a number of mods to help you feel like you're really in Tamriel, many of which are enabled by default. This section includes a few more optional mods that can enhance your playthrough, depending on your taste. Here are a couple worth calling out.
+
+{{< nexus 180087 >}}QuickPocket{{< /nexus >}} lets you pickpocket without opening the target's inventory or pausing the game. Sneak up behind someone, look at them, and help yourself.
 
 {{< nexus 154803 >}}DovaVR Locomotion{{< /nexus >}} allows you to walk by swinging your arms. Check out the [Movement](/how-to-play/movement) page or the mod's Nexus page to read more.
 

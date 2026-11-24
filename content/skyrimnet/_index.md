@@ -4,7 +4,7 @@ type = "chapter"
 weight = 16
 +++
 
-MGO can hand Skyrim's NPCs over to an AI that lets them think, talk, and act on their own, powered by {{< ext "https://goncalo22.github.io/SkyrimNet-GamePlugin/" >}}SkyrimNet{{< /ext >}}. It's optional and disabled by default, but if you want NPCs who respond to you in their own words (and remember what you've done), this is where you learn to turn it on and put it to use.
+MGO can hand Skyrim's NPCs over to an AI that lets them think, talk, and act on their own, powered by {{< nexus 198346 >}}SkyrimNet{{< /nexus >}}. It's optional and disabled by default, but if you want NPCs who respond to you in their own words (and remember what you've done), this is where you learn to turn it on and put it to use.
 
 {{< aside type="btw" title="The official docs" >}}
 SkyrimNet has extensive (if not quite exhaustive) {{< ext "https://goncalo22.github.io/SkyrimNet-GamePlugin/" >}}official documentation and wiki{{< /ext >}}. When these pages don't cover something you're after, that's the place to look.
