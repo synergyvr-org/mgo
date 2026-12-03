@@ -1,4 +1,4 @@
-# Annotations for the modlist-changelog shortcode on the RC4.7 load order page.
+# Annotations for the modlist-changelog shortcode on the RC4.7.1 load order page.
 # Loaded automatically because the file is named after the list CSV.
 # A swap or rename only applies to a comparison where every `from` is gone and
 # every `to` is new, so this one file serves both changelogs on the page.
@@ -73,9 +73,6 @@ to = "OSL Aroused - Arousal Reborn"
 from = "Campfire - Complete Camping System (Supports Skyrim VR)"
 to = "Wayfarer - A Convenient Camping Framework"
 
-[[swap]]
-from = ["CSX Quality Preset - Press END On PC To Customize", "CSX Balanced Preset - Press END On PC To Customize", "CSX Performance Preset - Press END On PC To Customize"]
-to = ["CSX Unified- Quality - Press END on PC to Customize", "CSX Unified- Balanced - Press END on PC to Customize", "CSX Unified- Performance - Press END on PC to Customize"]
 
 [[swap]]
 from = ["Dear Diary VR - Paper SkyUI and Categorized Favorites", "Dear Diary Light Skin for C.O.C.K.S VR"]
@@ -100,9 +97,5 @@ to = "LOD Distance - Quality"
 [[rename]]
 from = "MCM Recorder Settings"
 to = "MCM Recorder - MGO Settings"
-
-[[rename]]
-from = "Community Shaders Expanded (CSX)"
-to = "Community Shaders Expanded AIO"
 
 [notes]

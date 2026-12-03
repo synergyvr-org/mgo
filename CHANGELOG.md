@@ -4,6 +4,11 @@ All notable changes to the MGO documentation site, based on its [deployments](ht
 
 The site deploys continuously from `main`, so entries are grouped by date rather than version. Each date collects everything that went live that day. Multiple deployments of the same commit (re-runs and retries) are merged. The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## 2026-12-03
+
+### Changed
+- The internal build is now MGO 4.0 RC4.7.1, and its load order is listed. The URL did not change.
+
 ## 2026-11-28
 
 ### Added

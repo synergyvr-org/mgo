@@ -7,7 +7,7 @@ aliases = ['/load-order/mgo-4-rc4.5/']
 
 ## Updated 2026-10-25
 
-This is an older internal build. The latest one is [MGO 4.0 RC4.7](/load-order/internal/).
+This is an older internal build. The latest one is [MGO 4.0 RC4.7.1](/load-order/internal/).
 
 **MGO 4.0 RC4.5** was an internal build, shared with the dev team while they worked toward **RC5**. The load order is here, along with a [list of changes from RC4.1](#differences-from-rc4.1).
 
