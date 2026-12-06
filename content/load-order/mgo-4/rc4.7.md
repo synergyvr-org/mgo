@@ -1,13 +1,14 @@
 +++
 title = 'MGO 4.0 RC4.7.1 (internal)'
-linkTitle = 'Internal (RC4.7.1)'
-weight = 10
-aliases = ['/load-order/next/', '/load-order/internal/']
+weight = 37
+hidden = true
 +++
 
 ## Updated 2026-12-03
 
-**MGO 4.0 RC4.7.1** is an internal build, shared with the dev team while they work toward **RC5**. This won't be released more widely as-is, but it's the best look at where the list is headed. The load order is here, along with a [list of changes from RC4.2](#differences-from-rc4.2).
+This is an older internal build. The latest one is [MGO 4.0 RC4.8](/load-order/internal/).
+
+**MGO 4.0 RC4.7.1** was an internal build, shared with the dev team while they worked toward **RC5**. The load order is here, along with a [list of changes from RC4.2](#differences-from-rc4.2).
 
 You can also see [all of the changes since MGO 3.8.8.1](#differences-from-mgo-3881).
 
