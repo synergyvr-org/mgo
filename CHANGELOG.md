@@ -4,6 +4,14 @@ All notable changes to the MGO documentation site, based on its [deployments](ht
 
 The site deploys continuously from `main`, so entries are grouped by date rather than version. Each date collects everything that went live that day. Multiple deployments of the same commit (re-runs and retries) are merged. The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## 2026-12-11
+
+### Added
+- Added the load order for the latest internal build, MGO 4.0 RC4.9. It takes over the _Internal_ spot under MGO 4.0 BETA, along with the `/load-order/internal/` and `/load-order/next/` URLs.
+
+### Changed
+- The RC4.8 load order page is now hidden and removed from navigation, but (as usual) direct links will not break.
+
 ## 2026-12-05
 
 ### Added

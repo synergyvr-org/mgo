@@ -6,7 +6,7 @@ hidden = true
 
 ## Updated 2026-12-03
 
-This is an older internal build. The latest one is [MGO 4.0 RC4.8](/load-order/internal/).
+This is an older internal build. The latest one is [MGO 4.0 RC4.9](/load-order/internal/).
 
 **MGO 4.0 RC4.7.1** was an internal build, shared with the dev team while they worked toward **RC5**. The load order is here, along with a [list of changes from RC4.2](#differences-from-rc4.2).
 
