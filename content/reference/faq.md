@@ -44,7 +44,7 @@ It fails in several different places. Wabbajack verifies the game's files agains
 ## In the game
 
 {{< disclosure title="Why won't my torch light?" >}}
-Torches start unlit. Hold a fire spell near the torch's head or hold the torch to a candle, brazier, campfire, etc. to light it. See [Interaction](/how-to-play/interaction).
+Torches start unlit. Hold a fire spell near the torch's head or hold the torch to a candle, brazier, campfire, etc. to light it. See [Interactive Torches](/how-to-play/interaction/torches).
 {{< /disclosure >}}
 
 {{< disclosure title="Why doesn't brawling work?" >}}
