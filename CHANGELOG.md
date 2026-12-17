@@ -4,6 +4,20 @@ All notable changes to the MGO documentation site, based on its [deployments](ht
 
 The site deploys continuously from `main`, so entries are grouped by date rather than version. Each date collects everything that went live that day. Multiple deployments of the same commit (re-runs and retries) are merged. The format is based on [Keep a Changelog](https://keepachangelog.com/).
 
+## 2026-12-16
+
+### Added
+- VR Physical Lockpicking page, covering how to work the pick and the shiv (with video), and what to do when the keyhole is out of reach.
+- Immersive Harvesting page about gathering plants and insects by hand, with a bonus section on Cut The Wheat, plus videos for both.
+- Immersive Gathering page about mining and woodcutting, also with video.
+
+### Changed
+- Interaction is now a section with multiple pages (HIGGS, Interactive Activators VR, Immersive Reading, Interactive Torches, and the new pages listed above), plus a More Interaction page for Immersive Smithing and Interactive Instruments VR. The old URL, `/how-to-play/interaction/`, still works and now lists the sub-pages.
+- The FAQ's torch answer and the glossary's HIGGS entry now link to the new pages.
+
+### Removed
+- Realistic Mining for VR from the Interaction docs. Immersive Gathering has replaced it.
+
 ## 2026-12-11
 
 ### Added
